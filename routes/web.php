@@ -3,6 +3,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\PerpusAuthController;
 use App\Http\Controllers\NilaiAkademikController;
 use App\Http\Controllers\LaporanController;
+use App\Http\Controllers\ProfilController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -89,3 +90,6 @@ Route::prefix('uji-nilai')->group(function () {
 Route::get('/client-mahasiswa', function () {
     return view('client_mahasiswa');
 });
+
+// ROUTE PROFIL MAHASISWA
+Route::get('/profil', [ProfilController::class, 'index']);
