@@ -8,6 +8,10 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+Route::get('/tentang', function () {
+    return "Portal Akademik Versi 1.1";
+});
+
 Route::prefix('klinik')->group(function () {
 
     Route::get('/', function () {
